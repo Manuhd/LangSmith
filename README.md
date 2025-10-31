@@ -15,7 +15,7 @@ Think of it as:
 
 It's similar to Datadog / Postman / Firebase — but for LLM apps.
 
-✅ Why LangSmith is Needed
+## ✅ Why LangSmith is Needed
 
 When building LLM apps, you face:
 
@@ -30,7 +30,7 @@ LangSmith solves all of these.
 
 ##  Key Features of LangSmith
 
-✅ 1. Tracing (Debug Every Step)
+### ✅ 1. Tracing (Debug Every Step)
 
 Shows exactly what the LLM did:
 
@@ -46,7 +46,7 @@ Shows exactly what the LLM did:
 
 - Tokens used
 
-✅ Example (Python)
+#### Example (Python)
 
 ```
 import langsmith
@@ -62,7 +62,7 @@ print(result.output)
 
 ✅ You see full details in LangSmith UI.
 
-## ✅ 2. Prompt Debugging
+### ✅ 2. Prompt Debugging
 
 You can:
 
@@ -72,14 +72,14 @@ You can:
 
 - Test which prompt performs best
 
-✅ Example
+#### Example
 ```
 prompt = "Explain AI in simple words."
 ```
 
 In LangSmith UI, you can tweak prompt versions and test outputs.
 
-##  3. Dataset Management
+### 3. Dataset Management
 
 Upload or create datasets to test your LLM app.
 
@@ -89,16 +89,16 @@ Example:
 
 1,000 product questions
 
-✅ Example
+#### Example
 ```
 dataset = client.create_dataset("faq_test_set")
 client.create_example(dataset_id=dataset.id, inputs={"question": "What is LangGraph?"})
 ```
-##  4. Evaluation (LLM Eval)
+###  4. Evaluation (LLM Eval)
 
 Automatically test how good your model is.
 
-✅ Example
+#### Example
 ```
 client.run_evaluation(
     model="gpt-4o-mini",
@@ -116,7 +116,7 @@ client.run_evaluation(
 
 - Pass/Fail per question
 
-## 5. Monitoring & Analytics
+### 5. Monitoring & Analytics
 
 Track:
 
@@ -132,7 +132,7 @@ Track:
 
 Perfect for production applications.
 
-## 6. Version Control
+### 6. Version Control
 
 Versioning for:
 
